@@ -1,0 +1,6 @@
+DELETE FROM OrderItem;
+DELETE FROM GroupOrder;
+DELETE FROM Product;
+DELETE FROM Shop;
+DELETE FROM Participant;
+DELETE FROM Organizer;
